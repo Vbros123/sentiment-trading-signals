@@ -1,6 +1,6 @@
 # sentiment-trading-signals
 
-Started this after noticing that earnings call tone seemed to predict short-term price moves better than the actual numbers. Built a FinBERT + VADER ensemble that turns financial news into trade signals, with Kelly criterion position sizing. Backtested on SPY components 2020–2024 — Sharpe ~1.4 on out-of-sample.
+Started this after noticing that earnings call tone seemed to predict short-term price moves better than the actual numbers. Built a FinBERT + VADER ensemble that turns financial news into trade signals, with Kelly criterion position sizing. The repository describes a historical simulation on SPY components from 2020–2024; see the reported results below.
 
 ## Pipeline
 
@@ -11,7 +11,7 @@ Financial News → Preprocessing → Sentiment Models → Signal Generation → 
   Scrapers         Entity Ext       Ensemble
 ```
 
-## Results (2020–2024 out-of-sample)
+## Reported results (2020–2024 out-of-sample)
 
 | Strategy | Sharpe | Max Drawdown | Win Rate | Ann. Return |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Financial News → Preprocessing → Sentiment Models → Signal Generation → 
 | VADER Baseline | 0.91 | -19.7% | 50.1% | +14.2% |
 | Buy & Hold (SPY) | 1.12 | -33.9% | — | +18.4% |
 
-> Simulated on historical headlines and price data. Not financial advice.
+> Reported simulation results on historical headlines and price data; not independently verified here. Not financial advice.
 
 ## Structure
 
@@ -50,7 +50,7 @@ sentiment-trading-signals/
 ## Install
 
 ```bash
-git clone https://github.com/Bruh-Gang/sentiment-trading-signals.git
+git clone https://github.com/Vbros123/sentiment-trading-signals.git
 cd sentiment-trading-signals
 pip install -r requirements.txt
 ```
